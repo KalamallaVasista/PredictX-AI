@@ -1,0 +1,34 @@
+
+# Data analysis
+numpy
+pandas
+scipy
+
+# Data visualization
+matplotlib
+seaborn
+plotly
+
+# Machine learning
+scikit-learn
+xgboost
+
+# Explainable AI
+shap
+
+# API development
+fastapi
+uvicorn
+
+# Interactive dashboard
+streamlit
+
+# Experiment tracking
+mlflow
+
+# Testing
+pytest
+
+# Jupyter notebooks
+jupyter
+ipykernel
