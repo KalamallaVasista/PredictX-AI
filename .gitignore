@@ -25,8 +25,11 @@ data/raw/*
 data/processed/*
 data/external/*
 
-# Experiment tracking
+# MLflow experiment tracking
+mlflow.db
 mlruns/
+notebooks/mlruns/
+mlartifacts/
 
 # Operating system
 .DS_Store
